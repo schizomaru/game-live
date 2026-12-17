@@ -87,7 +87,7 @@ wordWeight.set('!steam\\b', 100);
 wordWeight.set('!discord\\b', 100);
 
 wordWeight.set('\\b(noob|newbie|iniciante|aprendendo)\\b', 100);
-wordWeight.set('\\bprimeira\s*vez\\b', 100);
-
+wordWeight.set('\\bprimeira\\s*vez\\b', 100);
+wordWeight.set('\\b(coop|cooperativo)\\b', 100);
 wordWeight.set('\\brerun\\b', 1);
-
+wordWeight.set('\\b(solo)\\b', 1);
